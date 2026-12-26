@@ -18,7 +18,7 @@ This is the official public release repository for the Windows product published
 Download the current Windows installer from [GitHub Releases](https://github.com/ScreenPact/ScreenPact/releases) or start at the [official download page](https://screenpact.com/download.html) to review the version, requirements, installer filename, and SHA-256 checksum.
 
 - Product: ScreenPact for Windows
-- Current version: 1.2.3
+- Current version: 1.2.4
 - Platform: 64-bit Windows 10 and Windows 11
 - Trial: 14 days; no credit card required
 - Help: [ScreenPact Help Center](https://screenpact.com/help/)
